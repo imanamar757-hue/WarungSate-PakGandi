@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warung Sate Pak Gandi — Belanja Sate Ayam di Jamin Puas</title>
+  <meta name="description" content="Selamat datang di Warung Sate Pak Gandi! Pesan sate ayam bakar daging pilihan dengan bumbu kacang gurih khas Pak Gandi, dibakar hangat saat dipesan." />
+  <link rel="icon" type="image/jpeg" href="logo-pak-gandi.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="#beranda" class="brand-link">
+        <img src="logo-pak-gandi.jpg" alt="Logo Warung Sate Pak Gandi" class="brand-logo" />
+        <div class="brand-text">
+          <strong>Warung Sate Pak Gandi</strong>
+          <span>Sate Ayam Bakar &amp; Bumbu Kacang Khas</span>
+        </div>
+      </a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#tentang">Tentang Kami</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#unduhan">Unduhan</a></li>
+        <li><a href="#artikel">Artikel</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+        <li>
+          <a href="https://www.instagram.com/satepaksgandi?dmpr=b3diNDlsOG44NGQy&utm_source=qr" target="_blank" rel="noopener noreferrer" data-social="instagram" class="nav-ig-link">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+            Instagram
+          </a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#menu" class="btn btn-primary btn-sm">Pesan Sekarang</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="beranda" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">🔥 Dibakar Langsung Saat Dipesan</span>
+          <h1>Warung Sate Pak Gandi</h1>
+          <p class="hero-tagline">Belanja Sate Ayam di Warung Sate Ayam Pak Gandi di Jamin Puas.</p>
+          <p class="hero-desc">
+            Selamat datang di Warung Sate Pak Gandi! Website ini menjadi tempat memesan sate ayam bakar yang gurih, hangat, dan siap dinikmati bersama keluarga.
+          </p>
+
+          <div class="hero-cta">
+            <a href="https://wa.me/6287794523092?text=Halo%20Admin%20Warung%20Sate%20Pak%20Gandi%2C%20saya%20ingin%20memesan%20sate%20ayam." target="_blank" rel="noopener noreferrer" class="btn btn-wa">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.92 11.92 0 0 0 5.83 1.49h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.19-1.24-6.19-3.51-8.42ZM12.07 21.84h-.01a9.9 9.9 0 0 1-5.05-1.38l-.36-.22-3.7.97.99-3.61-.24-.37a9.9 9.9 0 0 1-1.52-5.27c0-5.47 4.45-9.92 9.93-9.92 2.65 0 5.14 1.03 7.01 2.91a9.86 9.86 0 0 1 2.91 7.02c0 5.47-4.45 9.92-9.96 9.87Zm5.44-7.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+              </svg>
+              Pesan via WhatsApp
+            </a>
+            <a href="#menu" class="btn btn-outline-light">Lihat Menu &amp; Harga</a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <strong>Daging Pilihan</strong>
+              <span>Empuk &amp; bumbu kacang gurih</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Porsi Fleksibel</strong>
+              <span>Tersedia 10 &amp; 20 tusuk</span>
+            </div>
+            <div class="highlight-item">
+              <strong>Pesan Praktis</strong>
+              <span>Langsung terhubung ke WA Admin</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img src="sate-10-tusuk.jpg" alt="Sate Ayam Bakar dengan Bumbu Kacang Warung Sate Pak Gandi" />
+            <div class="hero-float-badge">
+              <div>
+                <strong>Sate Ayam Khas Pak Gandi</strong>
+                <span>Bumbu kacang gurih • Bawang merah • Jeruk nipis</span>
+              </div>
+              <span class="price-pill">Mulai Rp 20.000</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu & Order Calculator -->
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Menu Pilihan</span>
+          <h2>Pesan Sate Ayam Hangat Favorit Keluarga</h2>
+          <p>Pilih porsi 10 tusuk untuk santap praktis atau porsi 20 tusuk yang lebih hemat untuk dinikmati bersama keluarga dan teman.</p>
+        </div>
+
+        <div class="menu-layout">
+          <div class="products-grid">
+            <!-- Product 1 -->
+            <article class="product-card">
+              <div class="product-media">
+                <img src="sate-10-tusuk.jpg" alt="Sate Ayam 10 Tusuk Warung Sate Pak Gandi" />
+                <span class="product-badge">Porsi Personal</span>
+              </div>
+              <div class="product-body">
+                <div class="product-top">
+                  <h3 class="product-title">Sate Ayam 10 Tusuk</h3>
+                  <span class="product-price">Rp 20.000</span>
+                </div>
+                <p class="product-desc">
+                  Sate ayam bakar dengan daging ayam pilihan dan bumbu kacang gurih khas Pak Gandi. Porsi 10 tusuk pas untuk makan sendiri atau camilan hangat bersama keluarga.
+                </p>
+                <div class="product-actions">
+                  <div class="qty-control" aria-label="Atur jumlah Sate Ayam 10 Tusuk">
+                    <button type="button" class="qty-btn" data-qty-target="p10" data-qty-delta="-1" aria-label="Kurangi 10 tusuk">−</button>
+                    <span id="qty-p10" class="qty-value">1</span>
+                    <button type="button" class="qty-btn" data-qty-target="p10" data-qty-delta="1" aria-label="Tambah 10 tusuk">+</button>
+                  </div>
+                  <button type="button" class="btn btn-outline-dark btn-sm" data-quick-order="p10">Pilih Porsi</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Product 2 -->
+            <article class="product-card">
+              <div class="product-media zoom-family">
+                <img src="sate-10-tusuk.jpg" alt="Sate Ayam 20 Tusuk Warung Sate Pak Gandi" />
+                <span class="product-badge best">Lebih Hemat • Porsi Keluarga</span>
+              </div>
+              <div class="product-body">
+                <div class="product-top">
+                  <h3 class="product-title">Sate Ayam 20 Tusuk</h3>
+                  <span class="product-price">Rp 38.500</span>
+                </div>
+                <p class="product-desc">
+                  Sate ayam bakar dengan daging ayam pilihan dan bumbu kacang gurih khas Pak Gandi. Porsi 20 tusuk lebih hemat dan cocok untuk dinikmati ramai-ramai bersama keluarga atau teman.
+                </p>
+                <div class="product-actions">
+                  <div class="qty-control" aria-label="Atur jumlah Sate Ayam 20 Tusuk">
+                    <button type="button" class="qty-btn" data-qty-target="p20" data-qty-delta="-1" aria-label="Kurangi 20 tusuk">−</button>
+                    <span id="qty-p20" class="qty-value">0</span>
+                    <button type="button" class="qty-btn" data-qty-target="p20" data-qty-delta="1" aria-label="Tambah 20 tusuk">+</button>
+                  </div>
+                  <button type="button" class="btn btn-primary btn-sm" data-quick-order="p20">Pilih Porsi</button>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Quick WhatsApp Order Builder -->
+          <aside id="order-panel" class="order-panel" aria-label="Formulir Pemesanan Cepat WhatsApp">
+            <div class="order-panel-head">
+              <span style="font-size:1.35rem;">🍢</span>
+              <h3>Ringkasan Pesanan Cepat</h3>
+            </div>
+
+            <div class="order-summary-list">
+              <div id="summary-rows">
+                <div class="summary-row">
+                  <span>1x Sate Ayam 10 Tusuk</span>
+                  <strong>Rp 20.000</strong>
+                </div>
+              </div>
+              <div class="summary-total">
+                <span>Total Estimasi</span>
+                <span id="summary-total">Rp 20.000</span>
+              </div>
+            </div>
+
+            <form id="wa-order-form">
+              <div class="form-group">
+                <label for="customer-name">Nama Pemesan</label>
+                <input type="text" id="customer-name" class="form-control" placeholder="Contoh: Budi Santoso" />
+              </div>
+
+              <div class="form-group">
+                <label for="delivery-mode">Metode Pengambilan</label>
+                <select id="delivery-mode" class="form-control">
+                  <option value="Ambil di Warung">Ambil Langsung di Warung</option>
+                  <option value="Kirim / Antar (Konfirmasi Admin)">Kirim / Antar (Konfirmasi Ongkir Admin)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="order-note">Catatan Pesanan (Opsional)</label>
+                <input type="text" id="order-note" class="form-control" placeholder="Contoh: Bumbu dipisah, sambal pedas" />
+              </div>
+
+              <button type="submit" id="submit-wa-order" class="btn btn-wa" style="width:100%;">
+                Kirim Pesanan ke WhatsApp Admin
+              </button>
+            </form>
+
+            <div class="wa-greeting-note">
+              <strong>Info WA Admin (0877-9452-3092):</strong> Pesan otomatis terkirim rapi, sate langsung dibakar hangat setelah konfirmasi.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang Kami & Keunggulan -->
+    <section id="tentang" class="section section-warm">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Profil &amp; Kualitas</span>
+          <h2>Cita Rasa Rumahan yang Selalu Hangat</h2>
+          <p>Mengutamakan kualitas daging ayam pilihan, racikan bumbu kacang khas, serta kemudahan pemesanan online kapan saja.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="story-card">
+            <h3>Tentang Kami</h3>
+            <p>
+              Warung Sate Pak Gandi adalah usaha kuliner yang berfokus pada sate ayam bakar dengan bumbu kacang khas. Setiap tusuk dibuat dari daging ayam pilihan, dibakar saat dipesan, dan disajikan dengan cita rasa rumahan yang menggugah selera.
+            </p>
+          </div>
+          <div class="story-card">
+            <h3>Mengapa Memilih Warung Sate Pak Gandi?</h3>
+            <p>
+              Kami menyediakan pilihan porsi 10 dan 20 tusuk sehingga mudah disesuaikan untuk makan sendiri, keluarga, maupun acara kecil. Pemesanan bisa dilakukan kapan saja melalui website, dan admin kami siap membantu melalui WhatsApp.
+            </p>
+          </div>
+        </div>
+
+        <div class="section-header" style="margin-bottom:26px;">
+          <span class="section-kicker">Keunggulan Bisnis &amp; Produk</span>
+          <h2 style="font-size:1.65rem;">5 Alasan Pelanggan Mempercayai Kami</h2>
+        </div>
+
+        <div class="advantages-grid">
+          <div class="adv-card">
+            <div class="adv-num">1</div>
+            <p>Sate ayam dibakar saat dipesan sehingga selalu hangat</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-num">2</div>
+            <p>Bumbu kacang gurih dengan cita rasa khas</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-num">3</div>
+            <p>Pilihan porsi 10 dan 20 tusuk</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-num">4</div>
+            <p>Harga terjangkau untuk semua kalangan</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-num">5</div>
+            <p>Pemesanan mudah melalui website dan WhatsApp</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Pembuatan Sate -->
+    <section id="video" class="section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Dapur Kami</span>
+          <h2>Video Pembuatan Sate dengan Efisien</h2>
+          <p>Lihat langsung proses pembakaran sate ayam yang higienis, terkendali, dan efisien agar cita rasa tetap juara.</p>
+        </div>
+
+        <div class="video-wrap">
+          <div class="video-frame">
+            <iframe
+              src="https://www.youtube.com/embed/UbE0lV1I1bk"
+              title="Video Pembuatan Sate dengan Efisien - Warung Sate Pak Gandi"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="video-info">
+            <h3>Dibakar Segar di Atas Bara</h3>
+            <p>
+              Setiap pesanan sate ayam dikelola secara teliti mulai dari persiapan tusukan daging pilihan hingga proses pembakaran yang merata, sehingga aroma bakaran dan kelembutan daging tetap terjaga.
+            </p>
+            <a href="https://youtu.be/UbE0lV1I1bk" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Tonton Langsung di YouTube
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pusat Unduhan -->
+    <section id="unduhan" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Pusat Informasi &amp; Unduhan</span>
+          <h2>Silahkan Download Informasi Warung Sate Pak Gandi</h2>
+          <p>Unduh dokumen resmi berisi daftar harga lengkap, panduan menjadi reseller, dan langkah pemesanan praktis.</p>
+        </div>
+
+        <div class="download-grid">
+          <article class="download-card">
+            <div>
+              <div class="download-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <line x1="16" y1="13" x2="8" y2="13" />
+                  <line x1="16" y1="17" x2="8" y2="17" />
+                </svg>
+              </div>
+              <h3>1. Daftar Harga Lengkap Sate Pak Gandi</h3>
+              <p>Daftar harga seluruh pilihan porsi sate ayam yang tersedia.</p>
+            </div>
+            <a href="daftar-harga-sate-pak-gandi.pdf" download class="btn btn-outline-dark btn-sm">
+              Unduh disini (PDF)
+            </a>
+          </article>
+
+          <article class="download-card">
+            <div>
+              <div class="download-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+              </div>
+              <h3>2. Panduan Menjadi Reseller</h3>
+              <p>Informasi cara bergabung dan keuntungan menjadi reseller sate Pak Gandi.</p>
+            </div>
+            <a href="panduan-reseller-sate-pak-gandi.pdf" download class="btn btn-outline-dark btn-sm">
+              Unduh disini (PDF)
+            </a>
+          </article>
+
+          <article class="download-card">
+            <div>
+              <div class="download-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="21" r="1" />
+                  <circle cx="20" cy="21" r="1" />
+                  <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6" />
+                </svg>
+              </div>
+              <h3>3. Cara Pemesanan</h3>
+              <p>Langkah memesan sate melalui website maupun WhatsApp admin.</p>
+            </div>
+            <a href="cara-pemesanan-sate-pak-gandi.pdf" download class="btn btn-outline-dark btn-sm">
+              Unduh disini (PDF)
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Artikel & Edukasi -->
+    <section id="artikel" class="section section-warm">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Blog &amp; Edukasi Kuliner</span>
+          <h2>Wawasan Seputar Sate Ayam &amp; Bisnis Kuliner</h2>
+          <p>Baca tiga artikel lengkap mengenai strategi promosi kuliner online, teknik membakar sate yang aman dan lezat, serta perilaku konsumen digital.</p>
+        </div>
+
+        <div class="articles-grid">
+          <article class="article-card">
+            <div>
+              <div class="article-meta">
+                <span class="article-tag">Pemasaran Digital UMKM</span>
+                <span class="article-read">4 menit baca</span>
+              </div>
+              <h3>Strategi Promosi Online Warung Sate Ayam agar Makin Laris</h3>
+              <p class="article-excerpt">
+                Aroma sate yang baru diangkat dari bara memang sulit ditolak, tetapi aroma saja tidak cukup untuk memanggil pembeli ketika hampir semua orang sedang menatap layar ponsel.
+              </p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" data-article-index="0">Baca Artikel Lengkap</button>
+          </article>
+
+          <article class="article-card">
+            <div>
+              <div class="article-meta">
+                <span class="article-tag">Tips Kuliner &amp; Kesehatan</span>
+                <span class="article-read">5 menit baca</span>
+              </div>
+              <h3>Cara Membakar Sate Ayam agar Aman dan Tetap Lezat</h3>
+              <p class="article-excerpt">
+                Bagian sate yang sedikit gosong sering dianggap paling nikmat. Namun suhu, jarak bara, marinasi, dan lamanya pembakaran ikut menentukan keamanan dan kelezatan sate.
+              </p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" data-article-index="1">Baca Artikel Lengkap</button>
+          </article>
+
+          <article class="article-card">
+            <div>
+              <div class="article-meta">
+                <span class="article-tag">Perilaku Konsumen</span>
+                <span class="article-read">4 menit baca</span>
+              </div>
+              <h3>Alasan Pesan Sate Ayam Online Jadi Pilihan Banyak Orang</h3>
+              <p class="article-excerpt">
+                Harga yang jelas dan terasa sepadan, informasi kontak terpercaya, serta kemudahan pemesanan menjadi faktor utama pelanggan memilih pesan sate ayam secara online.
+              </p>
+            </div>
+            <button type="button" class="btn btn-primary btn-sm" data-article-index="2">Baca Artikel Lengkap</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us & Bio-Link Hub -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">Hubungi Kami</span>
+          <h2>Contact Us &amp; Lokasi Resmi</h2>
+          <p>Untuk informasi lebih lanjut, kemitraan reseller, atau pemesanan langsung, hubungi admin resmi Warung Sate Pak Gandi.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h3>Kontak Resmi Admin</h3>
+            <p>Untuk lebih lanjut hubungi admin kami melalui saluran resmi berikut:</p>
+
+            <div class="contact-list">
+              <a href="https://wa.me/6287794523092?text=Halo%20Admin%20Warung%20Sate%20Pak%20Gandi%2C%20saya%20ingin%20bertanya%20mengenai%20pemesanan." target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-item-icon">💬</div>
+                <div class="contact-item-text">
+                  <small>Nomor WhatsApp Official</small>
+                  <strong>087794523092</strong>
+                </div>
+              </a>
+
+              <a href="mailto:imanamar757@gmail.com" class="contact-item">
+                <div class="contact-item-icon">✉️</div>
+                <div class="contact-item-text">
+                  <small>Email Official</small>
+                  <strong>imanamar757@gmail.com</strong>
+                </div>
+              </a>
+
+              <a href="https://maps.app.goo.gl/UJmyajch5JxAbMLy5?g_st=ic" target="_blank" rel="noopener noreferrer" class="contact-item">
+                <div class="contact-item-icon">📍</div>
+                <div class="contact-item-text">
+                  <small>Visit Our Location (Google Maps)</small>
+                  <strong>Buka Peta Lokasi Warung Sate Pak Gandi</strong>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/satepaksgandi?dmpr=b3diNDlsOG44NGQy&utm_source=qr" target="_blank" rel="noopener noreferrer" data-social="instagram" class="contact-item">
+                <div class="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                  </svg>
+                </div>
+                <div class="contact-item-text">
+                  <small>Instagram Official</small>
+                  <strong>Kunjungi Instagram Warung Sate Pak Gandi</strong>
+                </div>
+              </a>
+
+              <a href="https://www.facebook.com/profile.php?id=61597516013160&mibextid=wwXIfr&mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" data-social="facebook" class="contact-item">
+                <div class="contact-item-icon">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                  </svg>
+                </div>
+                <div class="contact-item-text">
+                  <small>Facebook Official</small>
+                  <strong>Kunjungi Facebook Warung Sate Pak Gandi</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-card">
+            <h3>Hubungan Platform Digital &amp; Bio Link</h3>
+            <p>Website ini berfungsi sebagai pusat tautan (Bio Link) yang menghubungkan WhatsApp Business, Instagram, Facebook, YouTube, dan Google Maps Warung Sate Pak Gandi.</p>
+
+            <div class="biolink-grid">
+              <a href="https://wa.me/6287794523092" target="_blank" rel="noopener noreferrer" class="social-pill active-wa">
+                <span>🟢</span> WhatsApp Business
+              </a>
+              <a href="https://www.instagram.com/satepaksgandi?dmpr=b3diNDlsOG44NGQy&utm_source=qr" target="_blank" rel="noopener noreferrer" data-social="instagram" class="social-pill active-ig">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+                Instagram
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=61597516013160&mibextid=wwXIfr&mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" data-social="facebook" class="social-pill active-fb">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+                Facebook
+              </a>
+              <a href="https://youtu.be/UbE0lV1I1bk" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span>▶️</span> YouTube Video
+              </a>
+              <a href="https://maps.app.goo.gl/UJmyajch5JxAbMLy5?g_st=ic" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <span>🗺️</span> Google Maps
+              </a>
+              <button type="button" id="copy-biolink-btn" class="social-pill" style="text-align:left;">
+                <span>🔗</span> Salin Link Website
+              </button>
+            </div>
+            <p id="copy-feedback" style="font-size:0.82rem;color:#1f9d55;font-weight:700;min-height:20px;margin-bottom:10px;"></p>
+
+            <div class="auto-reply-box">
+              <small>Salam Jawab Otomatis WhatsApp Business</small>
+              <p>
+                "Selamat datang di Warung Sate Pak Gandi! Terima kasih telah menghubungi kami. Silakan pilih porsi Sate Ayam 10 Tusuk (Rp 20.000) atau 20 Tusuk (Rp 38.500), admin kami akan segera merespons pesanan Anda."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <img src="logo-pak-gandi.jpg" alt="Logo Warung Sate Pak Gandi" />
+        <div>
+          <strong>Warung Sate Pak Gandi</strong>
+          <span>Belanja Sate Ayam di Warung Sate Ayam Pak Gandi di Jamin Puas.</span>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#beranda">Beranda</a>
+        <a href="#menu">Menu</a>
+        <a href="#tentang">Tentang Kami</a>
+        <a href="#video">Video</a>
+        <a href="#unduhan">Unduhan</a>
+        <a href="#artikel">Artikel</a>
+        <a href="#kontak">Kontak</a>
+        <a href="https://www.instagram.com/satepaksgandi?dmpr=b3diNDlsOG44NGQy&utm_source=qr" target="_blank" rel="noopener noreferrer" data-social="instagram">Instagram</a>
+        <a href="https://www.facebook.com/profile.php?id=61597516013160&mibextid=wwXIfr&mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" data-social="facebook">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp CTA -->
+  <a href="https://wa.me/6287794523092?text=Halo%20Admin%20Warung%20Sate%20Pak%20Gandi%2C%20saya%20ingin%20memesan%20sate%20ayam." target="_blank" rel="noopener noreferrer" class="wa-fab" aria-label="Chat WhatsApp Admin Warung Sate Pak Gandi">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .1 5.36.1 11.96c0 2.11.55 4.17 1.6 5.98L0 24l6.23-1.63a11.92 11.92 0 0 0 5.83 1.49h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.19-1.24-6.19-3.51-8.42Z"/>
+    </svg>
+    <span>Chat WhatsApp</span>
+  </a>
+
+  <!-- Article Reader Modal -->
+  <div id="article-modal" class="modal-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-article-title">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="modal-article-title">Judul Artikel</h3>
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="Tutup artikel">&times;</button>
+      </div>
+      <div id="modal-article-body" class="modal-body"></div>
+      <div class="modal-footer">
+        <div style="display:flex;gap:8px;">
+          <button type="button" id="modal-prev-article" class="btn btn-outline-dark btn-sm">← Artikel Sebelumnya</button>
+          <button type="button" id="modal-next-article" class="btn btn-outline-dark btn-sm">Artikel Berikutnya →</button>
+        </div>
+        <button type="button" id="modal-order-cta" class="btn btn-primary btn-sm">Lihat Menu &amp; Pesan Sate</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
